@@ -1,1 +1,2 @@
 This repository is for my final project for my molecular structure course. In this project I performed an in-silico analysis of the binding of ceritinib to human cyclin dependent kinase 2. This was done to see if ceritinib has the potential to act as an inhibitor of human cyclin dependent kinase 2.
+In order to perform the same screening take the ligand 2.pdbqt and 3PXR.pdbqt file and use POKY DOCK or Autodock VINA to run a binding screening.
